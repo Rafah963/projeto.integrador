@@ -1,0 +1,46 @@
+local_anatomico,imagens,bases,regiao_grupo
+palms/soles,391,ISIC 2019,acral
+acral,131,"Derm7pt, HAM10000",acral
+head/neck,3490,ISIC 2019,cabeca_pescoco
+Head and neck,2916,MILK10k,cabeca_pescoco
+face,745,HAM10000,cabeca_pescoco
+FACE,570,PAD-UFES-20,cabeca_pescoco
+neck,168,HAM10000,cabeca_pescoco
+head neck,162,Derm7pt,cabeca_pescoco
+NOSE,158,PAD-UFES-20,cabeca_pescoco
+scalp,128,HAM10000,cabeca_pescoco
+NECK,93,PAD-UFES-20,cabeca_pescoco
+EAR,73,PAD-UFES-20,cabeca_pescoco
+ear,56,HAM10000,cabeca_pescoco
+LIP,23,PAD-UFES-20,cabeca_pescoco
+SCALP,18,PAD-UFES-20,cabeca_pescoco
+oral/genital,59,ISIC 2019,genital_oral
+genital,48,HAM10000,genital_oral
+Anogenital region,14,MILK10k,genital_oral
+lower extremity,4671,"HAM10000, ISIC 2019",membro_inferior
+Lower extremity,2062,MILK10k,membro_inferior
+lower limbs,390,Derm7pt,membro_inferior
+foot,319,HAM10000,membro_inferior
+THIGH,73,PAD-UFES-20,membro_inferior
+FOOT,16,PAD-UFES-20,membro_inferior
+upper extremity,2820,"HAM10000, ISIC 2019",membro_superior
+Upper extremity,1474,MILK10k,membro_superior
+FOREARM,392,PAD-UFES-20,membro_superior
+upper limbs,244,Derm7pt,membro_superior
+ARM,192,PAD-UFES-20,membro_superior
+HAND,126,PAD-UFES-20,membro_superior
+hand,90,HAM10000,membro_superior
+anterior torso,5486,ISIC 2019,tronco
+Trunk,3780,MILK10k,tronco
+back,2754,"Derm7pt, HAM10000",tronco
+trunk,1404,HAM10000,tronco
+abdomen,1272,"Derm7pt, HAM10000",tronco
+chest,599,"Derm7pt, HAM10000",tronco
+posterior torso,595,ISIC 2019,tronco
+CHEST,280,PAD-UFES-20,tronco
+BACK,248,PAD-UFES-20,tronco
+lateral torso,54,ISIC 2019,tronco
+buttocks,42,Derm7pt,tronco
+ABDOMEN,36,PAD-UFES-20,tronco
+,3499,"Fitzpatrick17k, ISIC 2019, MILK10k",
+unknown,234,HAM10000,

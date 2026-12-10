@@ -1,0 +1,11 @@
+variável,lesões com,% suspeitas com,lesões sem,% suspeitas sem,razão entre taxas
+lesao_coca,1182,93.6,703,52.1,1.8
+lesao_sangra,455,98.5,1430,71.6,1.38
+lesao_doi,302,98.0,1581,74.4,1.32
+lesao_mudou,132,82.6,1378,74.6,1.11
+lesao_cresceu,681,69.2,823,80.2,0.86
+lesao_elevada,1146,74.8,743,83.3,0.9
+fuma,153,97.4,1026,90.8,1.07
+bebe_alcool,296,92.6,883,91.4,1.01
+usa_agrotoxico,464,96.1,715,88.8,1.08
+historico_cancer_pele,542,92.1,637,91.4,1.01

@@ -1,0 +1,19 @@
+grupo,característica,lesoes,suspeitas,% suspeitas
+<30,faixa etária,1242,61,4.9
+30-44,faixa etária,3577,578,16.2
+45-59,faixa etária,6070,2011,33.1
+60-74,faixa etária,5928,3499,59.0
+75+,faixa etária,3725,2565,68.9
+cabeca_pescoco,local do corpo,4231,2871,67.9
+membro_superior,local do corpo,3057,1703,55.7
+tronco,local do corpo,9266,2985,32.2
+membro_inferior,local do corpo,4115,1372,33.3
+acral,local do corpo,151,41,27.2
+genital_oral,local do corpo,69,7,10.1
+exposta,exposição ao sol,7288,4574,62.8
+coberta,exposição ao sol,13601,4405,32.4
+masculino,sexo,11390,5114,44.9
+feminino,sexo,9516,3500,36.8
+I-II,fototipo,2147,1772,82.5
+III-IV,fototipo,1099,891,81.1
+V-VI,fototipo,200,156,78.0

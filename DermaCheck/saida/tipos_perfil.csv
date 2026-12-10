@@ -1,0 +1,9 @@
+diagnostico,lesoes,idade_mediana,idade_p25,idade_p75,pct_60mais,pct_homens,regiao_mais_comum,pct_regiao_mais_comum,pct_exposta_sol
+nv,10398,45.0,35.0,55.0,20,50,tronco,57,17
+bkl,2353,65.0,55.0,75.0,70,57,cabeca_pescoco,37,50
+df,260,50.0,40.0,60.0,36,51,membro_inferior,62,22
+vasc,397,55.0,40.0,70.0,43,48,tronco,50,24
+akiec,1572,65.0,55.0,75.0,69,58,cabeca_pescoco,42,79
+bcc,5102,65.0,55.0,75.0,71,59,tronco,38,49
+scc,1283,70.0,62.0,80.0,84,66,cabeca_pescoco,33,60
+mel,2958,65.0,50.0,75.0,61,58,tronco,43,36

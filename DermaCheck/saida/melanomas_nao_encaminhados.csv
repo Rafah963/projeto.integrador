@@ -1,0 +1,171 @@
+base,modalidade,id_imagem,idade,sexo,local_anatomico,score_malignidade,limiar,classe_prevista
+ham10000,dermatoscopia,ISIC_0029028,85.0,female,trunk,0.129903,0.422155,nv
+ham10000,dermatoscopia,ISIC_0027125,85.0,female,trunk,0.137857,0.422155,nv
+ham10000,dermatoscopia,ISIC_0029281,35.0,female,back,0.174946,0.422155,nv
+ham10000,dermatoscopia,ISIC_0024367,35.0,female,back,0.195701,0.422155,nv
+ham10000,dermatoscopia,ISIC_0027174,50.0,male,abdomen,0.414368,0.422155,nv
+ham10000,dermatoscopia,ISIC_0028901,35.0,female,ear,0.305064,0.422155,nv
+ham10000,dermatoscopia,ISIC_0032098,35.0,female,ear,0.290383,0.422155,nv
+ham10000,dermatoscopia,ISIC_0025783,65.0,male,back,0.382147,0.422155,nv
+ham10000,dermatoscopia,ISIC_0027387,45.0,female,back,0.210136,0.422155,nv
+ham10000,dermatoscopia,ISIC_0024911,45.0,female,back,0.12119,0.422155,nv
+ham10000,dermatoscopia,ISIC_0033074,45.0,male,chest,0.087748,0.422155,nv
+ham10000,dermatoscopia,ISIC_0034087,45.0,male,chest,0.064896,0.422155,nv
+ham10000,dermatoscopia,ISIC_0032722,45.0,male,chest,0.238925,0.422155,nv
+ham10000,dermatoscopia,ISIC_0034222,30.0,male,back,0.05562,0.422155,nv
+ham10000,dermatoscopia,ISIC_0032569,30.0,male,back,0.342527,0.422155,nv
+ham10000,dermatoscopia,ISIC_0034064,30.0,male,back,0.084386,0.422155,nv
+ham10000,dermatoscopia,ISIC_0027402,60.0,male,lower extremity,0.151231,0.422155,nv
+ham10000,dermatoscopia,ISIC_0030034,50.0,female,back,0.02022,0.422155,nv
+ham10000,dermatoscopia,ISIC_0028760,30.0,female,abdomen,0.012979,0.422155,nv
+ham10000,dermatoscopia,ISIC_0024700,35.0,female,trunk,0.116979,0.422155,nv
+ham10000,dermatoscopia,ISIC_0028003,30.0,male,lower extremity,0.365988,0.422155,nv
+ham10000,dermatoscopia,ISIC_0028017,50.0,female,back,0.080195,0.422155,nv
+ham10000,dermatoscopia,ISIC_0029839,65.0,male,back,0.296361,0.422155,nv
+ham10000,dermatoscopia,ISIC_0031146,20.0,female,chest,0.289523,0.422155,nv
+ham10000,dermatoscopia,ISIC_0031670,80.0,female,upper extremity,0.3791,0.422155,bkl
+ham10000,dermatoscopia,ISIC_0027797,50.0,female,back,0.027173,0.422155,nv
+ham10000,dermatoscopia,ISIC_0032985,25.0,male,upper extremity,0.421716,0.422155,nv
+ham10000,dermatoscopia,ISIC_0032936,25.0,male,upper extremity,0.392235,0.422155,nv
+ham10000,dermatoscopia,ISIC_0033232,25.0,male,upper extremity,0.372743,0.422155,nv
+isic2019,dermatoscopia,ISIC_0000306,50.0,male,upper extremity,0.134361,0.422155,nv
+isic2019,dermatoscopia,ISIC_0000482,,unknown,lower extremity,0.180514,0.422155,nv
+isic2019,dermatoscopia,ISIC_0009950,35.0,male,anterior torso,0.027827,0.422155,nv
+isic2019,dermatoscopia,ISIC_0010089,45.0,female,anterior torso,0.072529,0.422155,nv
+isic2019,dermatoscopia,ISIC_0010360,40.0,male,posterior torso,0.161527,0.422155,nv
+isic2019,dermatoscopia,ISIC_0010852,30.0,female,lower extremity,0.141011,0.422155,nv
+isic2019,dermatoscopia,ISIC_0011136,60.0,male,head/neck,0.357393,0.422155,nv
+isic2019,dermatoscopia,ISIC_0011344,25.0,female,upper extremity,0.212606,0.422155,nv
+isic2019,dermatoscopia,ISIC_0012434_downsampled,40.0,female,,0.068067,0.422155,nv
+isic2019,dermatoscopia,ISIC_0012450_downsampled,50.0,male,,0.246034,0.422155,nv
+isic2019,dermatoscopia,ISIC_0012988_downsampled,45.0,male,lateral torso,0.221356,0.422155,nv
+isic2019,dermatoscopia,ISIC_0013617_downsampled,60.0,male,lateral torso,0.233771,0.422155,nv
+isic2019,dermatoscopia,ISIC_0013702_downsampled,40.0,male,anterior torso,0.108979,0.422155,nv
+isic2019,dermatoscopia,ISIC_0014187_downsampled,80.0,female,head/neck,0.154346,0.422155,bkl
+isic2019,dermatoscopia,ISIC_0014423_downsampled,80.0,female,head/neck,0.307342,0.422155,bkl
+isic2019,dermatoscopia,ISIC_0014772_downsampled,75.0,male,upper extremity,0.235372,0.422155,nv
+isic2019,dermatoscopia,ISIC_0014862_downsampled,25.0,female,anterior torso,0.163799,0.422155,nv
+isic2019,dermatoscopia,ISIC_0014946_downsampled,65.0,male,posterior torso,0.421139,0.422155,nv
+isic2019,dermatoscopia,ISIC_0014983_downsampled,55.0,male,lower extremity,0.389743,0.422155,nv
+isic2019,dermatoscopia,ISIC_0053492,40.0,male,upper extremity,0.285206,0.422155,nv
+isic2019,dermatoscopia,ISIC_0053611,45.0,male,upper extremity,0.355266,0.422155,nv
+isic2019,dermatoscopia,ISIC_0053801,65.0,male,anterior torso,0.418788,0.422155,nv
+isic2019,dermatoscopia,ISIC_0053812,70.0,male,palms/soles,0.395433,0.422155,nv
+isic2019,dermatoscopia,ISIC_0053846,25.0,female,upper extremity,0.127959,0.422155,nv
+isic2019,dermatoscopia,ISIC_0054198,40.0,female,upper extremity,0.137561,0.422155,nv
+isic2019,dermatoscopia,ISIC_0054239,65.0,male,anterior torso,0.256224,0.422155,nv
+isic2019,dermatoscopia,ISIC_0054500,45.0,male,lower extremity,0.280387,0.422155,nv
+isic2019,dermatoscopia,ISIC_0054819,70.0,male,upper extremity,0.065677,0.422155,nv
+isic2019,dermatoscopia,ISIC_0054974,35.0,female,upper extremity,0.111159,0.422155,nv
+isic2019,dermatoscopia,ISIC_0055167,40.0,female,upper extremity,0.12736,0.422155,nv
+isic2019,dermatoscopia,ISIC_0055911,45.0,female,anterior torso,0.064376,0.422155,nv
+isic2019,dermatoscopia,ISIC_0056113,25.0,female,upper extremity,0.218296,0.422155,nv
+isic2019,dermatoscopia,ISIC_0056152,45.0,female,anterior torso,0.373222,0.422155,nv
+isic2019,dermatoscopia,ISIC_0056319,50.0,female,lower extremity,0.179467,0.422155,nv
+isic2019,dermatoscopia,ISIC_0056425,45.0,female,anterior torso,0.083215,0.422155,nv
+isic2019,dermatoscopia,ISIC_0056817,60.0,male,anterior torso,0.074813,0.422155,nv
+isic2019,dermatoscopia,ISIC_0056981,45.0,male,lower extremity,0.178312,0.422155,nv
+isic2019,dermatoscopia,ISIC_0057244,40.0,female,upper extremity,0.387857,0.422155,nv
+isic2019,dermatoscopia,ISIC_0057702,40.0,male,upper extremity,0.239059,0.422155,nv
+isic2019,dermatoscopia,ISIC_0058136,45.0,female,lower extremity,0.102886,0.422155,nv
+isic2019,dermatoscopia,ISIC_0058331,45.0,female,anterior torso,0.074628,0.422155,nv
+isic2019,dermatoscopia,ISIC_0058391,70.0,male,upper extremity,0.26007,0.422155,nv
+isic2019,dermatoscopia,ISIC_0058418,40.0,male,upper extremity,0.310754,0.422155,nv
+isic2019,dermatoscopia,ISIC_0058763,70.0,male,upper extremity,0.037988,0.422155,nv
+isic2019,dermatoscopia,ISIC_0058887,25.0,female,upper extremity,0.095249,0.422155,nv
+isic2019,dermatoscopia,ISIC_0058926,45.0,female,anterior torso,0.158673,0.422155,nv
+isic2019,dermatoscopia,ISIC_0059029,35.0,female,lower extremity,0.30981,0.422155,nv
+isic2019,dermatoscopia,ISIC_0059512,55.0,female,anterior torso,0.216437,0.422155,nv
+isic2019,dermatoscopia,ISIC_0060094,45.0,male,lower extremity,0.209778,0.422155,nv
+isic2019,dermatoscopia,ISIC_0060386,40.0,female,upper extremity,0.201793,0.422155,nv
+isic2019,dermatoscopia,ISIC_0060525,45.0,female,anterior torso,0.083309,0.422155,nv
+isic2019,dermatoscopia,ISIC_0060967,25.0,female,upper extremity,0.056513,0.422155,nv
+isic2019,dermatoscopia,ISIC_0060979,25.0,female,upper extremity,0.13233,0.422155,nv
+isic2019,dermatoscopia,ISIC_0061002,25.0,female,upper extremity,0.114228,0.422155,nv
+isic2019,dermatoscopia,ISIC_0061085,40.0,female,upper extremity,0.391977,0.422155,nv
+isic2019,dermatoscopia,ISIC_0061244,70.0,female,anterior torso,0.324587,0.422155,nv
+isic2019,dermatoscopia,ISIC_0061250,25.0,female,upper extremity,0.157359,0.422155,nv
+isic2019,dermatoscopia,ISIC_0061496,70.0,male,upper extremity,0.112909,0.422155,nv
+isic2019,dermatoscopia,ISIC_0062389,45.0,female,anterior torso,0.138772,0.422155,nv
+isic2019,dermatoscopia,ISIC_0062517,65.0,male,anterior torso,0.288721,0.422155,bkl
+isic2019,dermatoscopia,ISIC_0062530,45.0,male,lower extremity,0.162369,0.422155,nv
+isic2019,dermatoscopia,ISIC_0062559,,unknown,palms/soles,0.089771,0.422155,nv
+isic2019,dermatoscopia,ISIC_0062596,70.0,male,lower extremity,0.324388,0.422155,nv
+isic2019,dermatoscopia,ISIC_0062734,45.0,female,anterior torso,0.057821,0.422155,nv
+isic2019,dermatoscopia,ISIC_0062912,40.0,female,upper extremity,0.071173,0.422155,nv
+isic2019,dermatoscopia,ISIC_0063181,35.0,female,lower extremity,0.389148,0.422155,nv
+isic2019,dermatoscopia,ISIC_0063207,35.0,female,lower extremity,0.37972,0.422155,nv
+isic2019,dermatoscopia,ISIC_0064034,60.0,male,anterior torso,0.087074,0.422155,nv
+isic2019,dermatoscopia,ISIC_0064062,55.0,female,anterior torso,0.339347,0.422155,nv
+isic2019,dermatoscopia,ISIC_0064201,40.0,female,upper extremity,0.159377,0.422155,nv
+isic2019,dermatoscopia,ISIC_0064411,45.0,male,lower extremity,0.018678,0.422155,nv
+isic2019,dermatoscopia,ISIC_0064874,25.0,female,upper extremity,0.268392,0.422155,nv
+isic2019,dermatoscopia,ISIC_0064875,40.0,male,upper extremity,0.363839,0.422155,nv
+isic2019,dermatoscopia,ISIC_0064965,60.0,male,anterior torso,0.135546,0.422155,nv
+isic2019,dermatoscopia,ISIC_0064982,40.0,female,upper extremity,0.240887,0.422155,nv
+isic2019,dermatoscopia,ISIC_0065066,45.0,female,anterior torso,0.085729,0.422155,nv
+isic2019,dermatoscopia,ISIC_0065351,45.0,female,anterior torso,0.109237,0.422155,nv
+isic2019,dermatoscopia,ISIC_0065727,35.0,female,lower extremity,0.331714,0.422155,nv
+isic2019,dermatoscopia,ISIC_0065969,40.0,female,upper extremity,0.248664,0.422155,nv
+isic2019,dermatoscopia,ISIC_0066332,75.0,female,lower extremity,0.377497,0.422155,nv
+isic2019,dermatoscopia,ISIC_0066423,25.0,female,upper extremity,0.202801,0.422155,nv
+isic2019,dermatoscopia,ISIC_0066430,65.0,male,anterior torso,0.278439,0.422155,nv
+isic2019,dermatoscopia,ISIC_0066500,70.0,male,lower extremity,0.328528,0.422155,nv
+isic2019,dermatoscopia,ISIC_0066637,50.0,female,lower extremity,0.270352,0.422155,nv
+isic2019,dermatoscopia,ISIC_0066733,70.0,female,anterior torso,0.358192,0.422155,nv
+isic2019,dermatoscopia,ISIC_0066783,55.0,female,anterior torso,0.044351,0.422155,nv
+isic2019,dermatoscopia,ISIC_0066907,45.0,male,lower extremity,0.295358,0.422155,nv
+isic2019,dermatoscopia,ISIC_0067597,45.0,male,lower extremity,0.41581,0.422155,nv
+isic2019,dermatoscopia,ISIC_0067969,40.0,female,upper extremity,0.284364,0.422155,nv
+isic2019,dermatoscopia,ISIC_0067972,40.0,female,upper extremity,0.079915,0.422155,nv
+isic2019,dermatoscopia,ISIC_0068560,60.0,male,anterior torso,0.168014,0.422155,nv
+isic2019,dermatoscopia,ISIC_0068633,65.0,male,upper extremity,0.350745,0.422155,nv
+isic2019,dermatoscopia,ISIC_0068717,45.0,female,lower extremity,0.128076,0.422155,nv
+isic2019,dermatoscopia,ISIC_0068776,45.0,male,lower extremity,0.203356,0.422155,nv
+isic2019,dermatoscopia,ISIC_0069410,60.0,male,lower extremity,0.328481,0.422155,nv
+isic2019,dermatoscopia,ISIC_0069591,45.0,female,anterior torso,0.377086,0.422155,nv
+isic2019,dermatoscopia,ISIC_0069668,65.0,male,anterior torso,0.28506,0.422155,bkl
+isic2019,dermatoscopia,ISIC_0069864,40.0,male,upper extremity,0.416385,0.422155,nv
+isic2019,dermatoscopia,ISIC_0069908,45.0,female,anterior torso,0.078935,0.422155,nv
+isic2019,dermatoscopia,ISIC_0069984,40.0,male,upper extremity,0.262675,0.422155,nv
+isic2019,dermatoscopia,ISIC_0070352,40.0,female,upper extremity,0.304503,0.422155,nv
+isic2019,dermatoscopia,ISIC_0070465,45.0,male,lower extremity,0.230907,0.422155,nv
+isic2019,dermatoscopia,ISIC_0070711,60.0,male,anterior torso,0.277347,0.422155,nv
+isic2019,dermatoscopia,ISIC_0071101,70.0,male,palms/soles,0.395433,0.422155,nv
+isic2019,dermatoscopia,ISIC_0071132,40.0,male,upper extremity,0.376368,0.422155,nv
+isic2019,dermatoscopia,ISIC_0071559,45.0,female,anterior torso,0.059814,0.422155,nv
+isic2019,dermatoscopia,ISIC_0071668,45.0,female,anterior torso,0.269582,0.422155,nv
+isic2019,dermatoscopia,ISIC_0071906,35.0,female,upper extremity,0.225304,0.422155,nv
+isic2019,dermatoscopia,ISIC_0071957,45.0,male,upper extremity,0.092684,0.422155,nv
+isic2019,dermatoscopia,ISIC_0072230,45.0,male,lower extremity,0.229716,0.422155,nv
+isic2019,dermatoscopia,ISIC_0072280,55.0,female,anterior torso,0.049798,0.422155,nv
+isic2019,dermatoscopia,ISIC_0072371,40.0,female,upper extremity,0.149768,0.422155,nv
+isic2019,dermatoscopia,ISIC_0072441,40.0,male,upper extremity,0.302718,0.422155,nv
+isic2019,dermatoscopia,ISIC_0072694,40.0,female,upper extremity,0.126329,0.422155,nv
+isic2019,dermatoscopia,ISIC_0072713,70.0,male,upper extremity,0.07641,0.422155,nv
+isic2019,dermatoscopia,ISIC_0072773,50.0,female,lower extremity,0.22074,0.422155,nv
+isic2019,dermatoscopia,ISIC_0072896,25.0,female,upper extremity,0.211003,0.422155,nv
+isic2019,dermatoscopia,ISIC_0073119,45.0,female,anterior torso,0.060301,0.422155,nv
+milk10k,clinica,ISIC_0423080,40.0,female,Trunk,0.229652,0.307738,nv
+milk10k,clinica,ISIC_8990576,45.0,male,Trunk,0.141522,0.307738,nv
+milk10k,dermatoscopia,ISIC_2710427,50.0,female,Head and neck,0.224901,0.422155,nv
+milk10k,clinica,ISIC_0082447,30.0,male,Trunk,0.197222,0.307738,nv
+milk10k,dermatoscopia,ISIC_9512371,50.0,male,Lower extremity,0.08722,0.422155,nv
+milk10k,dermatoscopia,ISIC_2496140,65.0,female,Lower extremity,0.369333,0.422155,nv
+milk10k,dermatoscopia,ISIC_9434832,45.0,male,Trunk,0.278609,0.422155,nv
+milk10k,dermatoscopia,ISIC_5047162,35.0,male,Lower extremity,0.00301,0.422155,df
+milk10k,clinica,ISIC_8810193,45.0,female,Trunk,0.139666,0.307738,nv
+milk10k,clinica,ISIC_4011704,70.0,male,Trunk,0.190982,0.307738,nv
+milk10k,dermatoscopia,ISIC_7472087,45.0,female,Trunk,0.402467,0.422155,nv
+milk10k,dermatoscopia,ISIC_1151059,55.0,male,Trunk,0.254696,0.422155,bkl
+milk10k,clinica,ISIC_0411208,70.0,female,Lower extremity,0.05741,0.307738,vasc
+milk10k,dermatoscopia,ISIC_0450792,85.0,female,Lower extremity,0.09729,0.422155,vasc
+milk10k,dermatoscopia,ISIC_6250232,70.0,male,Trunk,0.24501,0.422155,bkl
+milk10k,clinica,ISIC_9209368,35.0,female,Trunk,0.270663,0.307738,nv
+milk10k,dermatoscopia,ISIC_9384345,35.0,female,Trunk,0.186261,0.422155,nv
+milk10k,dermatoscopia,ISIC_9820266,65.0,male,Trunk,0.178985,0.422155,nv
+milk10k,dermatoscopia,ISIC_1994166,55.0,male,Trunk,0.268207,0.422155,nv
+milk10k,dermatoscopia,ISIC_5442968,70.0,female,Trunk,0.203418,0.422155,nv
+milk10k,dermatoscopia,ISIC_2267440,40.0,female,Trunk,0.198208,0.422155,nv
+milk10k,clinica,ISIC_1509602,50.0,male,Lower extremity,0.11533,0.307738,nv
+milk10k,clinica,ISIC_9489971,65.0,male,Trunk,0.122273,0.307738,nv
