@@ -1,0 +1,181 @@
+﻿arquivo,coluna,tipo,descricao,valores_possiveis
+00_base_unica.csv,sexo_pad,texto,Sexo padronizado (padronização inicial da equipe; confira).,"masculino, feminino, vazio"
+00_base_unica.csv,idade_valida,decimal (anos),Idade com os valores 0 tratados como ausentes.,1–94; vazio
+00_base_unica.csv,faixa_etaria,texto,Faixa de idade_valida.,"<30, 30-44, 45-59, 60-74, 75+"
+00_base_unica.csv,regiao_corpo,texto,local_anatomico agrupado em 6 regiões por palavras inteiras (ver regioes.py).,"cabeca_pescoco, tronco, membro_superior, membro_inferior, acral, genital_oral"
+00_base_unica.csv,grupo_fototipo,texto,Fototipo agrupado.,"I-II, III-IV, V-VI"
+00_base_unica.csv,tipo_confirmacao,texto,"Como o diagnóstico foi confirmado (HAM10000, MILK10k, PAD-UFES-20).","histo, follow_up, consensus, confocal, clinico, single contributor clinical assessment"
+00_base_unica.csv,diagnostico_detalhado,texto,"Diagnóstico original antes do mapeamento para 8 classes (MILK10k: nível 3; PAD-UFES-20: ACK, BCC, MEL, NEV, SCC, SEK).",
+00_base_unica.csv,fuma,booleano,PAD-UFES-20: paciente fuma.,"True, False, vazio"
+00_base_unica.csv,bebe_alcool,booleano,PAD-UFES-20: consome bebida alcoólica.,"True, False, vazio"
+00_base_unica.csv,usa_agrotoxico,booleano,PAD-UFES-20: usa agrotóxicos.,"True, False, vazio"
+00_base_unica.csv,historico_cancer_pele,booleano,PAD-UFES-20: o paciente ou alguém da família já teve câncer de pele.,"True, False, vazio"
+00_base_unica.csv,historico_cancer,booleano,PAD-UFES-20: o paciente ou alguém da família já teve algum câncer.,"True, False, vazio"
+00_base_unica.csv,tem_agua_encanada,booleano,PAD-UFES-20: a casa tem água encanada (indicador socioeconômico).,"True, False, vazio"
+00_base_unica.csv,tem_rede_esgoto,booleano,PAD-UFES-20: a casa tem rede de esgoto.,"True, False, vazio"
+00_base_unica.csv,lesao_coca,booleano,PAD-UFES-20: a lesão coça.,"True, False, vazio"
+00_base_unica.csv,lesao_cresceu,booleano,PAD-UFES-20: a lesão cresceu.,"True, False, vazio"
+00_base_unica.csv,lesao_doi,booleano,PAD-UFES-20: a lesão dói.,"True, False, vazio"
+00_base_unica.csv,lesao_mudou,booleano,PAD-UFES-20: a lesão mudou de aspecto.,"True, False, vazio"
+00_base_unica.csv,lesao_sangra,booleano,PAD-UFES-20: a lesão sangra.,"True, False, vazio"
+00_base_unica.csv,lesao_elevada,booleano,PAD-UFES-20: a lesão é elevada (em relevo).,"True, False, vazio"
+00_base_unica.csv,"origem_pai, origem_mae",texto,PAD-UFES-20: país de origem da família do pai e da mãe (ascendência; a maioria é de imigrantes europeus no ES).,"POMERANIA, GERMANY, ITALY, BRAZIL, ..."
+00_base_unica.csv,"diametro_1_mm, diametro_2_mm",decimal (mm),PAD-UFES-20: os dois diâmetros da lesão.,
+00_base_unica.csv,"prod_classe_prevista, prod_score_malignidade, prod_encaminhar",texto / decimal / booleano,Resposta do modelo em produção. Preenchido só nas imagens de teste das 4 bases da produção (ver 02_predicoes_teste.csv).,
+00_base_unica.csv,"v8_classe_prevista, v8_score_malignidade, v8_encaminhar",texto / decimal / booleano,Resposta do candidato v8. Preenchido só nas imagens de teste.,
+01_catalogo_imagens.csv,base,texto,Base pública de onde a imagem veio.,"derm7pt, fitzpatrick17k, ham10000, isic2019, milk10k, pad_ufes20"
+01_catalogo_imagens.csv,modalidade,texto,Como a foto foi tirada. clinica = foto comum (celular/câmera); dermatoscopia = com lente de aumento e luz própria (dermatoscópio).,"clinica, dermatoscopia"
+01_catalogo_imagens.csv,id_imagem,texto,"Identificador único da imagem (chave da tabela). Prefixos: ISIC_ (HAM10000, ISIC 2019, MILK10k), PAT_ (PAD-UFES-20), D7_ (Derm7pt), F17_ (Fitzpatrick17k).",único por linha
+01_catalogo_imagens.csv,id_grupo,texto,Agrupa imagens da mesma lesão ou do mesmo paciente (HAM10000/ISIC/MILK10k/Derm7pt: lesão; PAD-UFES-20: paciente; Fitzpatrick17k: grupo de quase-duplicatas). Um grupo nunca aparece em duas partições.,várias imagens por grupo
+01_catalogo_imagens.csv,diagnostico,texto (código),"Diagnóstico da lesão, padronizado nas 8 classes do DermaCheck. É a variável-alvo.","akiec, bcc, bkl, df, mel, nv, scc, vasc"
+01_catalogo_imagens.csv,diagnostico_nome,texto,Nome do diagnóstico em português.,ver tabela de classes
+01_catalogo_imagens.csv,maligno,booleano,"True se o diagnóstico é maligno ou pré-maligno (akiec, bcc, mel, scc). É o alvo da triagem.","True, False"
+01_catalogo_imagens.csv,idade,decimal (anos),Idade do paciente. Algumas bases arredondam para múltiplos de 5. Existem 90 registros com idade 0: trate como possível erro de digitação.,0–94; vazio = não informado
+01_catalogo_imagens.csv,sexo,texto,"Sexo do paciente, sem padronização entre bases.","male, female, MALE, FEMALE, unknown, vazio"
+01_catalogo_imagens.csv,local_anatomico,texto,"Parte do corpo onde está a lesão, sem padronização (ex.: Trunk, trunk, anterior torso; head/neck, Head and neck, head neck).",~45 valores distintos; vazio = não informado
+01_catalogo_imagens.csv,fototipo,inteiro,"Fototipo de Fitzpatrick (cor da pele): 1 = muito clara, sempre queima; 6 = negra, nunca queima. Só existe no PAD-UFES-20 e no Fitzpatrick17k.",1–6; vazio = não informado
+01_catalogo_imagens.csv,confirmado_biopsia,booleano,"True se o diagnóstico foi confirmado por exame histopatológico (biópsia), o padrão-ouro.","True, False, vazio = base não informa"
+01_catalogo_imagens.csv,particao,texto,"Em que conjunto a imagem foi usada: treino (aprender), validacao (ajustar limiar/escolher modelo) ou teste (avaliação final, nunca visto no treino).","treino, validacao, teste"
+02_predicoes_teste.csv,modelo,texto,"Qual modelo gerou a predição. producao = modelo servido hoje pela API (ensemble v4+v6, 4 bases); candidato_v8 = versão experimental treinada com 6 bases (não foi para produção).","producao, candidato_v8"
+02_predicoes_teste.csv,base,texto,Base pública de onde a imagem veio.,"derm7pt, fitzpatrick17k, ham10000, isic2019, milk10k, pad_ufes20"
+02_predicoes_teste.csv,modalidade,texto,Como a foto foi tirada. clinica = foto comum (celular/câmera); dermatoscopia = com lente de aumento e luz própria (dermatoscópio).,"clinica, dermatoscopia"
+02_predicoes_teste.csv,id_imagem,texto,"Identificador único da imagem (chave da tabela). Prefixos: ISIC_ (HAM10000, ISIC 2019, MILK10k), PAT_ (PAD-UFES-20), D7_ (Derm7pt), F17_ (Fitzpatrick17k).",único por linha
+02_predicoes_teste.csv,id_grupo,texto,Agrupa imagens da mesma lesão ou do mesmo paciente (HAM10000/ISIC/MILK10k/Derm7pt: lesão; PAD-UFES-20: paciente; Fitzpatrick17k: grupo de quase-duplicatas). Um grupo nunca aparece em duas partições.,várias imagens por grupo
+02_predicoes_teste.csv,diagnostico,texto (código),"Diagnóstico da lesão, padronizado nas 8 classes do DermaCheck. É a variável-alvo.","akiec, bcc, bkl, df, mel, nv, scc, vasc"
+02_predicoes_teste.csv,diagnostico_nome,texto,Nome do diagnóstico em português.,ver tabela de classes
+02_predicoes_teste.csv,maligno,booleano,"True se o diagnóstico é maligno ou pré-maligno (akiec, bcc, mel, scc). É o alvo da triagem.","True, False"
+02_predicoes_teste.csv,idade,decimal (anos),Idade do paciente. Algumas bases arredondam para múltiplos de 5. Existem 90 registros com idade 0: trate como possível erro de digitação.,0–94; vazio = não informado
+02_predicoes_teste.csv,sexo,texto,"Sexo do paciente, sem padronização entre bases.","male, female, MALE, FEMALE, unknown, vazio"
+02_predicoes_teste.csv,local_anatomico,texto,"Parte do corpo onde está a lesão, sem padronização (ex.: Trunk, trunk, anterior torso; head/neck, Head and neck, head neck).",~45 valores distintos; vazio = não informado
+02_predicoes_teste.csv,fototipo,inteiro,"Fototipo de Fitzpatrick (cor da pele): 1 = muito clara, sempre queima; 6 = negra, nunca queima. Só existe no PAD-UFES-20 e no Fitzpatrick17k.",1–6; vazio = não informado
+02_predicoes_teste.csv,confirmado_biopsia,booleano,"True se o diagnóstico foi confirmado por exame histopatológico (biópsia), o padrão-ouro.","True, False, vazio = base não informa"
+02_predicoes_teste.csv,prob_akiec,decimal (0–1),Probabilidade calibrada de a imagem ser akiec (ceratose actínica / Bowen). As 8 colunas prob_* somam 1.,
+02_predicoes_teste.csv,prob_bcc,decimal (0–1),Probabilidade calibrada de a imagem ser bcc (carcinoma basocelular). As 8 colunas prob_* somam 1.,
+02_predicoes_teste.csv,prob_bkl,decimal (0–1),Probabilidade calibrada de a imagem ser bkl (lesão queratósica benigna). As 8 colunas prob_* somam 1.,
+02_predicoes_teste.csv,prob_df,decimal (0–1),Probabilidade calibrada de a imagem ser df (dermatofibroma). As 8 colunas prob_* somam 1.,
+02_predicoes_teste.csv,prob_mel,decimal (0–1),Probabilidade calibrada de a imagem ser mel (melanoma). As 8 colunas prob_* somam 1.,
+02_predicoes_teste.csv,prob_nv,decimal (0–1),Probabilidade calibrada de a imagem ser nv (nevo melanocítico). As 8 colunas prob_* somam 1.,
+02_predicoes_teste.csv,prob_scc,decimal (0–1),Probabilidade calibrada de a imagem ser scc (carcinoma espinocelular). As 8 colunas prob_* somam 1.,
+02_predicoes_teste.csv,prob_vasc,decimal (0–1),Probabilidade calibrada de a imagem ser vasc (lesão vascular). As 8 colunas prob_* somam 1.,
+02_predicoes_teste.csv,classe_prevista,texto (código),Classe com maior probabilidade. Compare com diagnostico para montar a matriz de confusão.,"akiec, bcc, bkl, df, mel, nv, scc, vasc"
+02_predicoes_teste.csv,score_malignidade,decimal (0–1),"Soma de prob_akiec + prob_bcc + prob_mel + prob_scc. Quanto maior, maior o risco.",0–1
+02_predicoes_teste.csv,limiar,decimal (0–1),"Ponto de corte usado para a modalidade da imagem, escolhido na validação para encaminhar ≥ 90% dos malignos e ≥ 85% dos melanomas.",um valor por modelo e modalidade
+02_predicoes_teste.csv,encaminhar_dermatologista,booleano,Decisão de triagem: True quando score_malignidade >= limiar. É o que o app mostra ao profissional.,"True, False"
+03_historico_treino.csv,modelo,texto,"Nome do modelo: versão + arquitetura + resolução + variante (ex.: v4a_effb3_384_mel = versão 4a, EfficientNet-B3, 384 px, foco em melanoma). effb3_300_baseline = v1.",13 modelos
+03_historico_treino.csv,execucao,texto,Pasta/data da execução no Kaggle (AAAAMMDD-HHMMSS).,
+03_historico_treino.csv,epoca,inteiro,Número da época (uma passada completa pelas imagens de treino).,1–20
+03_historico_treino.csv,loss_treino,decimal,Erro médio (cross-entropy) no treino. Deve cair ao longo das épocas.,
+03_historico_treino.csv,valid_balanced_accuracy,decimal (0–1),Acurácia balanceada: média do recall das 8 classes. Não é enganada pelo desbalanceamento.,
+03_historico_treino.csv,valid_melanoma_recall,decimal (0–1),Fração dos melanomas que o modelo classificou como melanoma.,
+03_historico_treino.csv,valid_malignant_auc,decimal (0–1),"AUC do score de malignidade (maligno × benigno). 0,5 = acaso; 1 = perfeito. Usada para escolher a melhor época.",
+03_historico_treino.csv,valid_melanoma_auc,decimal (0–1),AUC de melanoma × resto.,
+03_historico_treino.csv,valid_mean_auc,decimal (0–1),Média de valid_malignant_auc e valid_melanoma_auc.,
+03_historico_treino.csv,valid_auc_<base>,decimal (0–1),"AUC maligno na validação de cada base (ham10000, isic2019, pad_ufes20, milk10k, derm7pt, fitzpatrick17k).",
+03_historico_treino.csv,valid_auc_<base>_clinica,decimal (0–1),"Mesmo que acima, só nas fotos clínicas da base.",
+03_historico_treino.csv,segundos,decimal,Duração da época em segundos (GPU T4 do Kaggle).,
+04_metricas_por_versao.csv,versao,texto,Versão do modelo.,"v1, v2, v3, ens_v4v5, producao_v4v6, candidato_v8"
+04_metricas_por_versao.csv,data,data,Data do treino.,AAAA-MM-DD
+04_metricas_por_versao.csv,descricao,texto,O que mudou na versão.,
+04_metricas_por_versao.csv,limiar_unico,decimal,Limiar de triagem único usado para calcular sensibilidade/especificidade desta tabela.,
+04_metricas_por_versao.csv,recorte,texto,geral ou <base> - <modalidade> (v1/v2 só têm a base).,
+04_metricas_por_versao.csv,n,inteiro,Número de imagens de teste no recorte.,
+04_metricas_por_versao.csv,n_malignos,inteiro,Quantas dessas imagens são malignas.,
+04_metricas_por_versao.csv,balanced_accuracy,decimal (0–1),Acurácia balanceada nas 8 classes (só na linha geral).,
+04_metricas_por_versao.csv,acuracia,decimal (0–1),Acurácia simples (enganosa: ~40% das imagens são nevos).,
+04_metricas_por_versao.csv,f1_macro,decimal (0–1),Média do F1 das classes.,
+04_metricas_por_versao.csv,recall_melanoma,decimal (0–1),Fração de melanomas classificados como melanoma.,
+04_metricas_por_versao.csv,auc_maligno,decimal (0–1),AUC do score de malignidade.,
+04_metricas_por_versao.csv,ece,decimal (0–1),"Expected Calibration Error: quanto as probabilidades erram em média. Meta ≤ 0,05.",
+04_metricas_por_versao.csv,sensibilidade,decimal (0–1),"Dos malignos, quantos foram encaminhados. Métrica principal (meta ≥ 0,90).",
+04_metricas_por_versao.csv,especificidade,decimal (0–1),"Dos benignos, quantos NÃO foram encaminhados (evita alarme falso).",
+04_metricas_por_versao.csv,taxa_encaminhamento,decimal (0–1),Fração de todas as imagens encaminhadas ao dermatologista.,
+04_metricas_por_versao.csv,auc_melanoma,decimal (0–1),AUC de melanoma × resto.,
+05_auditoria_fototipo.csv,modelo,texto,producao ou candidato_v8.,
+05_auditoria_fototipo.csv,conjunto,texto,Quais imagens foram avaliadas.,
+05_auditoria_fototipo.csv,grupo_fototipo,texto,"Grupo de cor de pele: I-II (clara), III-IV (intermediária), V-VI (escura) ou todos.","todos, I-II, III-IV, V-VI"
+05_auditoria_fototipo.csv,limiar_clinica,decimal,Limiar de foto clínica usado.,
+05_auditoria_fototipo.csv,n,inteiro,Imagens no grupo.,
+05_auditoria_fototipo.csv,n_malignos,inteiro,Imagens malignas no grupo.,
+05_auditoria_fototipo.csv,sensibilidade,decimal (0–1),Malignos encaminhados.,
+05_auditoria_fototipo.csv,especificidade,decimal (0–1),Benignos não encaminhados.,
+05_auditoria_fototipo.csv,taxa_encaminhamento,decimal (0–1),Fração encaminhada.,
+05_auditoria_fototipo.csv,auc_maligno,decimal (0–1),AUC do score de malignidade no grupo.,
+05_auditoria_fototipo.csv,n_melanomas,inteiro,Melanomas no grupo.,
+05_auditoria_fototipo.csv,melanomas_encaminhados,decimal (0–1),Fração dos melanomas encaminhados.,
+06_base_caracteristicas_lesao.csv,base,texto,Base de origem.,"pad_ufes20, derm7pt"
+06_base_caracteristicas_lesao.csv,id_lesao,texto,"Lesão. PAD-UFES-20: PAT_<paciente>_<lesão> (o número da lesão se repete entre pacientes, por isso leva o paciente junto). Derm7pt: D7_<caso> (= id_grupo do catálogo).",único por linha
+06_base_caracteristicas_lesao.csv,id_paciente,texto,PAD-UFES-20: paciente (um paciente pode ter várias lesões).,PAT_xxx; vazio no Derm7pt
+06_base_caracteristicas_lesao.csv,"diagnostico, diagnostico_nome",texto,"Diagnóstico nas 8 classes do DermaCheck. Vazio em 24 lesões do Derm7pt (melanose e miscellaneous), que ficam fora da taxonomia.","akiec, bcc, bkl, df, mel, nv, scc, vasc"
+06_base_caracteristicas_lesao.csv,diagnostico_original,texto,Diagnóstico como a base registrou. No Derm7pt inclui a espessura do melanoma.,"ex.: melanoma (in situ), clark nevus, BCC"
+06_base_caracteristicas_lesao.csv,maligno,booleano,"Alvo. True = akiec, bcc, mel ou scc. Vazio quando o diagnóstico está fora das 8 classes.","True, False, vazio"
+06_base_caracteristicas_lesao.csv,particao,texto,Partição do DermaCheck (a mesma do catálogo). Vazio em 28 lesões do Derm7pt que o treino descartou.,"treino, validacao, teste"
+06_base_caracteristicas_lesao.csv,particao_oficial_derm7pt,texto,Divisão oficial dos autores do Derm7pt (útil para comparar com artigos).,"treino, validacao, teste; vazio no PAD"
+06_base_caracteristicas_lesao.csv,n_imagens,inteiro,Quantas fotos da lesão existem no catálogo do DermaCheck.,
+06_base_caracteristicas_lesao.csv,idade,decimal (anos),PAD-UFES-20. O Derm7pt não informa idade.,
+06_base_caracteristicas_lesao.csv,sexo,texto,Sexo padronizado.,"masculino, feminino, vazio"
+06_base_caracteristicas_lesao.csv,regiao_corpo,texto,"Local agrupado em 6 regiões (mesma regra da base única, em regioes.py).","cabeca_pescoco, tronco, membro_superior, membro_inferior, acral, genital_oral"
+06_base_caracteristicas_lesao.csv,local_original,texto,Local como veio na base.,
+06_base_caracteristicas_lesao.csv,fototipo,inteiro,PAD-UFES-20: fototipo de Fitzpatrick.,"1–6, vazio"
+06_base_caracteristicas_lesao.csv,confirmado_biopsia,booleano,PAD-UFES-20: se foi biopsiada. O Derm7pt não informa por caso.,"True, False, vazio"
+06_base_caracteristicas_lesao.csv,elevacao,texto,Relevo da lesão. PAD-UFES-20 só tem plana/elevada; o Derm7pt separa palpável (elevada) de nodular.,"plana, elevada, nodular"
+06_base_caracteristicas_lesao.csv,lesao_elevada,booleano,elevacao diferente de plana.,"True, False"
+06_base_caracteristicas_lesao.csv,"lesao_sangra, lesao_doi, lesao_coca, lesao_cresceu, lesao_mudou",booleano,PAD-UFES-20: sintomas relatados pelo paciente. Vazio = não soube responder.,"True, False, vazio"
+06_base_caracteristicas_lesao.csv,"diametro_1_mm, diametro_2_mm, diametro_maior_mm",decimal (mm),"PAD-UFES-20: diâmetros medidos. Só foram medidos em 1.179 lesões, 92% delas malignas: o dado faltante não é aleatório.",
+06_base_caracteristicas_lesao.csv,rede_pigmentar,texto,Derm7pt: malha de linhas pigmentadas. Atípica vale 2 pontos no escore.,"ausente, tipica, atipica"
+06_base_caracteristicas_lesao.csv,estrias,texto,Derm7pt: linhas radiais na borda. Irregulares valem 1 ponto.,"ausente, regulares, irregulares"
+06_base_caracteristicas_lesao.csv,pigmentacao,texto,Derm7pt: áreas escuras sem estrutura. Irregular vale 1 ponto.,"ausente, difusa_regular, difusa_irregular, localizada_regular, localizada_irregular"
+06_base_caracteristicas_lesao.csv,estruturas_regressao,texto,Derm7pt: áreas brancas (cicatriz) e/ou azuis (grânulos). Presença vale 1 ponto.,"ausente, areas_azuis, areas_brancas, azuis_e_brancas"
+06_base_caracteristicas_lesao.csv,pontos_globulos,texto,Derm7pt: pontos e glóbulos pigmentados. Irregulares valem 1 ponto.,"ausente, regulares, irregulares"
+06_base_caracteristicas_lesao.csv,veu_azul_esbranquicado,texto,Derm7pt: área azul com aspecto de vidro fosco. Presente vale 2 pontos.,"ausente, presente"
+06_base_caracteristicas_lesao.csv,estruturas_vasculares,texto,Derm7pt: padrão dos vasos. Arborizantes são típicos do carcinoma basocelular; pontilhados e lineares irregulares valem 2 pontos.,"ausente, arborizantes, em_virgula, pontilhados, em_grampo, em_area_de_regressao, lineares_irregulares, em_coroa"
+06_base_caracteristicas_lesao.csv,escore_7_pontos,inteiro,"Derm7pt: soma do checklist de 7 pontos (Argenziano et al., 1998). ≥ 3 sugere melanoma.",0–10
+06_base_caracteristicas_lesao.csv,dificuldade_diagnostico,texto,Derm7pt: dificuldade relatada pelos especialistas.,"baixa, media, alta"
+06_base_caracteristicas_lesao.csv,conduta_medica,texto,"Derm7pt: o que foi feito com a lesão. Não use como fator: é uma decisão tomada depois do diagnóstico (nenhuma lesão acompanhada é maligna), ou seja, vazamento do alvo.","retirada_cirurgica, acompanhamento_clinico, nenhum_exame_adicional"
+originais/Derm7pt_meta.csv,case_num,inteiro,Caso (= lesão). D7_<case_num> é o id_grupo do catálogo.,1–1011
+originais/Derm7pt_meta.csv,diagnosis,texto,"Diagnóstico (20 valores, com subtipos e espessura do melanoma).",
+originais/Derm7pt_meta.csv,seven_point_score,inteiro,Escore do checklist de 7 pontos.,0–10
+originais/Derm7pt_meta.csv,"pigment_network, streaks, pigmentation, regression_structures, dots_and_globules, blue_whitish_veil, vascular_structures",texto,Os 7 critérios dermatoscópicos (ver tradução em 06_base_caracteristicas_lesao.csv).,
+originais/Derm7pt_meta.csv,level_of_diagnostic_difficulty,texto,Dificuldade.,"low, medium, high"
+originais/Derm7pt_meta.csv,elevation,texto,Relevo.,"flat, palpable, nodular"
+originais/Derm7pt_meta.csv,location,texto,Local anatômico.,9 valores
+originais/Derm7pt_meta.csv,sex,texto,Sexo.,"male, female"
+originais/Derm7pt_meta.csv,management,texto,Conduta.,"excision, clinical follow up, no further examination"
+originais/Derm7pt_meta.csv,"clinic, derm",texto,Caminho das imagens clínica e dermatoscópica.,
+originais/Derm7pt_meta.csv,"case_id, notes",texto,Identificador e observações dos autores.,
+originais/PAD-UFES-20_metadata.csv,patient_id,texto,Paciente.,PAT_xxx
+originais/PAD-UFES-20_metadata.csv,lesion_id,inteiro,Lesão.,
+originais/PAD-UFES-20_metadata.csv,img_id,texto,Imagem; sem .png = id_imagem do catálogo.,PAT_<paciente>_<lesão>_<n>.png
+originais/PAD-UFES-20_metadata.csv,"smoke, drink, pesticide",booleano,"Fuma, bebe, usa agrotóxico.","True, False, vazio"
+originais/PAD-UFES-20_metadata.csv,"skin_cancer_history, cancer_history",booleano,Histórico pessoal ou familiar de câncer de pele / qualquer câncer.,"True, False, vazio"
+originais/PAD-UFES-20_metadata.csv,"has_piped_water, has_sewage_system",booleano,"Água encanada, rede de esgoto.","True, False, vazio"
+originais/PAD-UFES-20_metadata.csv,"background_father, background_mother",texto,Origem da família.,"POMERANIA, GERMANY, ITALY, BRAZIL, BRASIL, UNK, ..."
+originais/PAD-UFES-20_metadata.csv,age,inteiro,Idade.,
+originais/PAD-UFES-20_metadata.csv,gender,texto,Sexo.,"MALE, FEMALE, vazio"
+originais/PAD-UFES-20_metadata.csv,fitspatrick,inteiro,Fototipo (grafia original).,"1–6, vazio"
+originais/PAD-UFES-20_metadata.csv,region,texto,Local anatômico.,14 valores
+originais/PAD-UFES-20_metadata.csv,"diameter_1, diameter_2",decimal,Diâmetros em mm.,
+originais/PAD-UFES-20_metadata.csv,diagnostic,texto,Diagnóstico.,"ACK, BCC, MEL, NEV, SCC, SEK"
+originais/PAD-UFES-20_metadata.csv,"itch, grew, hurt, changed, bleed, elevation",texto,"Sintomas: coça, cresceu, dói, mudou, sangra, elevada.","True, False, UNK"
+originais/PAD-UFES-20_metadata.csv,biopsed,booleano,Se foi biopsiada.,"True, False"
+originais/HAM10000_metadata.csv,lesion_id,texto,Identificador da lesão (= id_grupo no catálogo).,HAM_xxxxxxx
+originais/HAM10000_metadata.csv,image_id,texto,Identificador da imagem (= id_imagem).,ISIC_xxxxxxx
+originais/HAM10000_metadata.csv,dx,texto,"Diagnóstico (7 classes, sem scc).","akiec, bcc, bkl, df, mel, nv, vasc"
+originais/HAM10000_metadata.csv,dx_type,texto,"Como o diagnóstico foi confirmado: histo (biópsia), follow_up (acompanhamento), consensus (consenso de especialistas), confocal (microscopia confocal).","histo, follow_up, consensus, confocal"
+originais/HAM10000_metadata.csv,age,decimal,Idade (múltiplos de 5).,0–85; vazio
+originais/HAM10000_metadata.csv,sex,texto,Sexo.,"male, female, unknown"
+originais/HAM10000_metadata.csv,localization,texto,Local anatômico.,15 valores
+originais/MILK10k_metadata.csv,isic_id,texto,Identificador da imagem.,ISIC_xxxxxxx
+originais/MILK10k_metadata.csv,url,texto,Link público da imagem no ISIC Archive (permite baixar a imagem).,
+originais/MILK10k_metadata.csv,license,texto,Licença da imagem.,CC-BY-NC
+originais/MILK10k_metadata.csv,attribution,texto,Autoria.,
+originais/MILK10k_metadata.csv,"pixels_x, pixels_y",inteiro,Dimensões da imagem em pixels.,
+originais/MILK10k_metadata.csv,image_manipulation,texto,Manipulação da imagem.,
+originais/MILK10k_metadata.csv,image_type,texto,Modalidade.,"dermoscopic, clinical: close-up"
+originais/MILK10k_metadata.csv,concomitant_biopsy,booleano,Se houve biópsia.,
+originais/MILK10k_metadata.csv,sex,texto,Sexo.,"male, female"
+originais/MILK10k_metadata.csv,age_approx,inteiro,Idade aproximada (múltiplos de 5).,
+originais/MILK10k_metadata.csv,"anatom_site_1, anatom_site_2, anatom_site_special",texto,Local anatômico em níveis de detalhe.,
+originais/MILK10k_metadata.csv,diagnosis_1 … diagnosis_4,texto,Diagnóstico hierárquico: nível 1 (Benign/Malignant/Indeterminate) até nível 4 (subtipo). O DermaCheck mapeia o nível 3 para as 8 classes.,ex.: Malignant > Malignant melanocytic proliferations > Melanoma Invasive
+originais/MILK10k_metadata.csv,diagnosis_confirm_type,texto,Como o diagnóstico foi confirmado.,"histopathology, ..."
+originais/MILK10k_metadata.csv,melanocytic,booleano,Se a lesão é melanocítica.,
+originais/MILK10k_metadata.csv,lesion_id,texto,Identificador da lesão (liga as 2 imagens).,IL_xxxxxxx

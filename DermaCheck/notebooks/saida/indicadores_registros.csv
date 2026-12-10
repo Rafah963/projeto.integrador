@@ -1,0 +1,7 @@
+,quantidade
+imagens na base original,42395
+lesões na base tratada (uma linha por lesão),24323
+imagens agrupadas por serem da mesma lesão,18072
+lesões sem diagnóstico (descartadas),0
+idades 0 tratadas como ausentes (imagens),90
+"lesões com idade, sexo e local (usadas no modelo A)",18963

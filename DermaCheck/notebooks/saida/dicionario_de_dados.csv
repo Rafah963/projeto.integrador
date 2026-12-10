@@ -1,0 +1,37 @@
+variável,tipo,descrição,valores possíveis,origem,% ausente,observações
+lesao,texto,"Chave da lesão: id_grupo; no PAD-UFES-20, o id_imagem sem o sufixo da foto",24323 valores distintos (identificador),Criada pelo grupo,0.0,Uma linha por lesão; a primeira foto é mantida
+base,texto,,"ham10000, isic2019, milk10k, fitzpatrick17k, pad_ufes20, derm7pt",Pacote (00_base_unica.csv),0.0,
+id_grupo,texto,,23805 valores distintos (identificador),Pacote (00_base_unica.csv),0.0,
+id_imagem,texto,,24323 valores distintos (identificador),Pacote (00_base_unica.csv),0.0,
+n_imagens_lesao,número,Quantas fotos a lesão tinha na base original,1 a 51,Criada pelo grupo,0.0,Lesões malignas têm mais fotos
+particao,texto,,"treino, teste, validacao",Pacote (00_base_unica.csv),0.0,
+modalidade,texto,,"dermatoscopia, clinica",Pacote (00_base_unica.csv),0.0,
+diagnostico,texto,,"nv, bcc, mel, bkl, akiec, scc, vasc, df",Pacote (00_base_unica.csv),0.0,
+diagnostico_nome,texto,,"Nevo melanocítico, Carcinoma basocelular, Melanoma, Lesão queratósica benigna, Ceratose actínica / carcinoma intraepitelial (Bowen), Carcinoma espinocelular, Lesão vascular, Dermatofibroma",Pacote (00_base_unica.csv),0.0,
+maligno,booleano,,"True, False",Pacote (00_base_unica.csv),0.0,
+idade_grupo,número,"Idade em anos, com 0 tratado como ausente",5 a 94,Criada pelo grupo,15.5,Arredondada de 5 em 5 anos em 3 bases
+faixa_grupo,texto,Faixa etária com cortes múltiplos de 5,"45-59, 60-74, 75+, 30-44, <30",Criada pelo grupo,15.5,"Cortes em 30, 45, 60 e 75"
+sexo_grupo,texto,"Sexo padronizado (masculino, feminino, nao_informado)","masculino, feminino, nao_informado",Criada pelo grupo,0.0,"No PAD-UFES-20, só existe no fluxo de biópsia"
+regiao_grupo,texto,"Local do corpo em 6 regiões, pela tabela de-para do grupo","tronco, cabeca_pescoco, membro_inferior, membro_superior, acral, genital_oral",Criada pelo grupo,14.1,44 grafias originais
+regiao_exposta_sol,booleano,Verdadeiro se a região é cabeça/pescoço ou membro superior,"True, False",Criada pelo grupo,14.1,Aproximação de exposição ao sol
+fototipo,número,,1 a 6,Pacote (00_base_unica.csv),85.8,
+grupo_fototipo,texto,Fototipo agrupado.,"I-II, III-IV, V-VI",Pacote (00_base_unica.csv),85.8,
+confirmado_biopsia,booleano,,"True, False",Pacote (00_base_unica.csv),40.3,
+tipo_confirmacao,texto,"Como o diagnóstico foi confirmado (HAM10000, MILK10k, PAD-UFES-20).","histo, follow_up, clinico, consensus, single contributor clinical assessment, confocal",Pacote (00_base_unica.csv),40.3,
+fuma,booleano,PAD-UFES-20: paciente fuma.,"True, False",Pacote (00_base_unica.csv),95.2,
+bebe_alcool,booleano,PAD-UFES-20: consome bebida alcoólica.,"True, False",Pacote (00_base_unica.csv),95.2,
+usa_agrotoxico,booleano,PAD-UFES-20: usa agrotóxicos.,"True, False",Pacote (00_base_unica.csv),95.2,
+historico_cancer_pele,booleano,PAD-UFES-20: o paciente ou alguém da família já teve câncer de pele.,"True, False",Pacote (00_base_unica.csv),95.2,
+historico_cancer,booleano,PAD-UFES-20: o paciente ou alguém da família já teve algum câncer.,"True, False",Pacote (00_base_unica.csv),95.2,
+tem_agua_encanada,booleano,PAD-UFES-20: a casa tem água encanada (indicador socioeconômico).,"True, False",Pacote (00_base_unica.csv),95.2,
+tem_rede_esgoto,booleano,PAD-UFES-20: a casa tem rede de esgoto.,"True, False",Pacote (00_base_unica.csv),95.2,
+origem_pai,texto,,"POMERANIA, GERMANY, ITALY, BRAZIL, NETHERLANDS, PORTUGAL, POLAND, CZECH (+3)",Pacote (00_base_unica.csv),95.5,
+origem_mae,texto,,"POMERANIA, GERMANY, ITALY, BRAZIL, PORTUGAL, NETHERLANDS, POLAND, NORWAY (+2)",Pacote (00_base_unica.csv),95.5,
+lesao_coca,booleano,PAD-UFES-20: a lesão coça.,"True, False",Pacote (00_base_unica.csv),92.3,
+lesao_cresceu,booleano,PAD-UFES-20: a lesão cresceu.,"True, False",Pacote (00_base_unica.csv),93.8,
+lesao_doi,booleano,PAD-UFES-20: a lesão dói.,"True, False",Pacote (00_base_unica.csv),92.3,
+lesao_mudou,booleano,PAD-UFES-20: a lesão mudou de aspecto.,"True, False",Pacote (00_base_unica.csv),93.8,
+lesao_sangra,booleano,PAD-UFES-20: a lesão sangra.,"True, False",Pacote (00_base_unica.csv),92.3,
+lesao_elevada,booleano,PAD-UFES-20: a lesão é elevada (em relevo).,"True, False",Pacote (00_base_unica.csv),92.2,
+diametro_1_mm,número,,1 a 100,Pacote (00_base_unica.csv),95.2,
+diametro_2_mm,número,,1 a 70,Pacote (00_base_unica.csv),95.2,

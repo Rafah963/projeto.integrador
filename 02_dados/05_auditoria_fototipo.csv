@@ -1,0 +1,9 @@
+﻿modelo,conjunto,grupo_fototipo,limiar_clinica,n,n_malignos,sensibilidade,especificidade,taxa_encaminhamento,auc_maligno,n_melanomas,melanomas_encaminhados
+producao,Fitzpatrick17k inteiro,todos,0.3017,2494,1924,0.9132,0.514,0.8156,0.8458,573,0.8551
+producao,Fitzpatrick17k inteiro,I-II,0.3017,1402,1063,0.8984,0.5634,0.7867,0.8556,331,0.8278
+producao,Fitzpatrick17k inteiro,III-IV,0.3017,794,615,0.9285,0.4637,0.8401,0.8375,168,0.8869
+producao,Fitzpatrick17k inteiro,V-VI,0.3017,197,154,0.9351,0.3488,0.8731,0.8103,47,0.8723
+candidato_v8,teste do Fitzpatrick17k,todos,0.3966,861,662,0.9471,0.7638,0.7828,0.9409,196,0.8776
+candidato_v8,teste do Fitzpatrick17k,I-II,0.3966,466,356,0.9382,0.7727,0.7704,0.94,112,0.8571
+candidato_v8,teste do Fitzpatrick17k,III-IV,0.3966,286,215,0.9535,0.7183,0.7867,0.9391,61,0.9016
+candidato_v8,teste do Fitzpatrick17k,V-VI,0.3966,72,57,0.9825,0.8667,0.8056,0.9602,14,0.9286

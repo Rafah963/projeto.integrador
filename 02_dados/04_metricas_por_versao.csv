@@ -1,0 +1,34 @@
+﻿versao,data,descricao,limiar_unico,recorte,n,balanced_accuracy,acuracia,f1_macro,recall_melanoma,auc_maligno,ece,n_malignos,sensibilidade,especificidade,taxa_encaminhamento,auc_melanoma
+v1,2026-09-28,Só HAM10000,0.0682,geral,1497.0,0.7664,0.8464,0.7394,0.6667,0.9282,0.0722,,,,,
+v1,2026-09-28,Só HAM10000,0.0682,ham10000,,,,,,0.9282,,,0.9392,0.7644,0.3747,
+v2,2026-09-29,+ ISIC 2019 + PAD-UFES-20,0.3984,geral,4085.0,0.5995,0.7322,0.5867,0.6652,0.9079,0.0365,,,,,
+v2,2026-09-29,+ ISIC 2019 + PAD-UFES-20,0.3984,ham10000,,,,,,0.934,,,0.8514,0.8993,0.2492,
+v2,2026-09-29,+ ISIC 2019 + PAD-UFES-20,0.3984,isic2019,,,,,,0.8545,,,0.8523,0.6977,0.5735,
+v2,2026-09-29,+ ISIC 2019 + PAD-UFES-20,0.3984,pad_ufes20,,,,,,0.9879,,,0.9683,0.9014,0.7771,
+v3,2026-09-29,+ MILK10k no treino,0.2874,geral,5631.0,0.6699,0.7484,0.6339,0.5714,0.9246,0.0192,,,,,
+v3,2026-09-29,+ MILK10k no treino,0.2874,ham10000 - dermatoscopia,1497.0,,,,,0.945,,296.0,0.8108,0.9076,0.2345,
+v3,2026-09-29,+ MILK10k no treino,0.2874,isic2019 - dermatoscopia,2265.0,,,,,0.8743,,1117.0,0.8066,0.7875,0.5055,
+v3,2026-09-29,+ MILK10k no treino,0.2874,milk10k - clinica,773.0,,,,,0.8876,,563.0,0.9432,0.6476,0.7827,
+v3,2026-09-29,+ MILK10k no treino,0.2874,milk10k - dermatoscopia,773.0,,,,,0.9165,,563.0,0.9556,0.6286,0.7969,
+v3,2026-09-29,+ MILK10k no treino,0.2874,pad_ufes20 - clinica,323.0,,,,,0.9869,,252.0,0.9841,0.8732,0.7957,
+ens_v4v5,2026-10-01,"Ensemble de 4 modelos (384 px, aug. de celular)",0.5164,geral,5631.0,0.7057,0.7846,0.6999,0.7379,0.9423,0.0192,,,,,
+ens_v4v5,2026-10-01,"Ensemble de 4 modelos (384 px, aug. de celular)",0.5164,ham10000 - dermatoscopia,1497.0,,,,,0.9626,,296.0,0.8074,0.9484,0.2011,0.9565
+ens_v4v5,2026-10-01,"Ensemble de 4 modelos (384 px, aug. de celular)",0.5164,isic2019 - dermatoscopia,2265.0,,,,,0.9,,1117.0,0.8165,0.8162,0.4958,0.9137
+ens_v4v5,2026-10-01,"Ensemble de 4 modelos (384 px, aug. de celular)",0.5164,milk10k - clinica,773.0,,,,,0.8931,,563.0,0.9325,0.6714,0.7684,0.9335
+ens_v4v5,2026-10-01,"Ensemble de 4 modelos (384 px, aug. de celular)",0.5164,milk10k - dermatoscopia,773.0,,,,,0.9321,,563.0,0.9538,0.7238,0.7697,0.9458
+ens_v4v5,2026-10-01,"Ensemble de 4 modelos (384 px, aug. de celular)",0.5164,pad_ufes20 - clinica,323.0,,,,,0.9927,,252.0,0.9802,0.9014,0.7864,0.989
+producao_v4v6,2026-10-02,Ensemble v4+v6 (com metadados) - EM PRODUÇÃO,0.5254,geral,5631.0,0.7145,0.7906,0.7109,0.7193,0.944,0.0161,,,,,
+producao_v4v6,2026-10-02,Ensemble v4+v6 (com metadados) - EM PRODUÇÃO,0.5254,ham10000 - dermatoscopia,1497.0,,,,,0.9636,,296.0,0.8176,0.9567,0.1964,0.9582
+producao_v4v6,2026-10-02,Ensemble v4+v6 (com metadados) - EM PRODUÇÃO,0.5254,isic2019 - dermatoscopia,2265.0,,,,,0.901,,1117.0,0.8057,0.838,0.4795,0.9136
+producao_v4v6,2026-10-02,Ensemble v4+v6 (com metadados) - EM PRODUÇÃO,0.5254,milk10k - clinica,773.0,,,,,0.8975,,563.0,0.9272,0.6952,0.7581,0.9374
+producao_v4v6,2026-10-02,Ensemble v4+v6 (com metadados) - EM PRODUÇÃO,0.5254,milk10k - dermatoscopia,773.0,,,,,0.9362,,563.0,0.9556,0.719,0.7723,0.9472
+producao_v4v6,2026-10-02,Ensemble v4+v6 (com metadados) - EM PRODUÇÃO,0.5254,pad_ufes20 - clinica,323.0,,,,,0.993,,252.0,0.9802,0.9437,0.7771,0.9932
+candidato_v8,2026-10-05,Ensemble v8 (+ Derm7pt + Fitzpatrick17k),0.4787,geral,6788.0,0.7104,0.7702,0.695,0.6834,0.9384,0.02,,,,,
+candidato_v8,2026-10-05,Ensemble v8 (+ Derm7pt + Fitzpatrick17k),0.4787,derm7pt - clinica,148.0,,,,,0.9196,,44.0,0.6591,0.9712,0.2162,0.9234
+candidato_v8,2026-10-05,Ensemble v8 (+ Derm7pt + Fitzpatrick17k),0.4787,derm7pt - dermatoscopia,148.0,,,,,0.8894,,44.0,0.6364,0.9615,0.2162,0.8828
+candidato_v8,2026-10-05,Ensemble v8 (+ Derm7pt + Fitzpatrick17k),0.4787,fitzpatrick17k - clinica,861.0,,,,,0.9418,,662.0,0.929,0.809,0.7584,0.9365
+candidato_v8,2026-10-05,Ensemble v8 (+ Derm7pt + Fitzpatrick17k),0.4787,ham10000 - dermatoscopia,1497.0,,,,,0.9488,,296.0,0.7872,0.9425,0.2017,0.9428
+candidato_v8,2026-10-05,Ensemble v8 (+ Derm7pt + Fitzpatrick17k),0.4787,isic2019 - dermatoscopia,2265.0,,,,,0.8949,,1117.0,0.8111,0.8214,0.4905,0.9109
+candidato_v8,2026-10-05,Ensemble v8 (+ Derm7pt + Fitzpatrick17k),0.4787,milk10k - clinica,773.0,,,,,0.8878,,563.0,0.9432,0.6333,0.7865,0.9234
+candidato_v8,2026-10-05,Ensemble v8 (+ Derm7pt + Fitzpatrick17k),0.4787,milk10k - dermatoscopia,773.0,,,,,0.9227,,563.0,0.9449,0.7,0.7697,0.935
+candidato_v8,2026-10-05,Ensemble v8 (+ Derm7pt + Fitzpatrick17k),0.4787,pad_ufes20 - clinica,323.0,,,,,0.9841,,252.0,0.9881,0.8873,0.7957,0.9895
